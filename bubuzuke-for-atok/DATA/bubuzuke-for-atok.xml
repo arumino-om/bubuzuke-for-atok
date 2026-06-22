@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<plugin_info>
+    <name>AI言葉遣い矯正</name>
+    <description>お口のよろしくない言葉をお上品に変換するプラグイン</description>
+    <copyright>Copyright (c) 2026 Arumino</copyright>
+    <major_version>0</major_version>
+    <minor_version>1</minor_version>
+</plugin_info>
